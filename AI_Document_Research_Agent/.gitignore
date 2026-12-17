@@ -1,0 +1,13 @@
+.env
+
+.venv/
+
+__pycache__/
+
+uploaded_documents/
+
+faiss_index/
+*.pyc
+generated_reports/
+
+*.log
